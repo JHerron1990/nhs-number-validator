@@ -7,9 +7,7 @@ A lightweight, enterprise-grade Python command-line utility that validates 10-di
 * **Robust Input Sanitisation:** Automatically strips spaces and hyphens so users can type naturally.
 * **Continuous Interface:** A safe, user-friendly command-line loop allowing batch verification without restarting the script.
 * **Production-Grade Structure:** Written using modern Python standards, including type hinting, docstrings, and a main runtime guard.
-* **Modern Tooling:** Pre-configured for `uv` environment management and ultra-fast `Ruff` linting/formatting.
-
----
+* **Modern Tooling:** Pre-configured for `uv` environment management and `Ruff` linting/formatting.
 
 ## How the Algorithm Works
 The NHS uses a specific checksum process to prevent data entry errors:
@@ -18,13 +16,11 @@ The NHS uses a specific checksum process to prevent data entry errors:
 3. Subtracts the remainder from 11 to determine the check digit.
 4. Validates the result against the final (10th) digit. (If the calculated result is 10, the number is automatically deemed invalid).
 
----
-
 ## Getting Started
 
 ### Prerequisites
 * Python 3.8 or higher installed on your system.
-* [uv](https://github.com/astral-sh/uv) installed (modern, ultra-fast Python package and environment manager).
+* [uv](https://github.com/astral-sh/uv) installed.
 
 ### Installation
 1. Clone this repository to your local machine:
@@ -62,4 +58,4 @@ uv x ruff format
 ```
 
 ## License
-This project is licensed under the MIT Licence - see the LICENSE file for details.
+This project is licensed under the MIT Licence.

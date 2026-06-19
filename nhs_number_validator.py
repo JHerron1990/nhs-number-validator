@@ -5,7 +5,7 @@ This script provides a utility function to validate 10-digit National Health
 Service (NHS) numbers using the standard Modulus 11 checksum algorithm. 
 It includes a continuous command-line interface for batch checking.
 
-Author: Your Name
+Author: Joshua Herron
 Date: June 2026
 Version: 1.0.0
 License: MIT
