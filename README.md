@@ -39,7 +39,7 @@ cd nhs-number-validator
 Instead of manually managing virtual environments, use uv to safely execute the script with a single command:
 
 ```bash
-uv run nhs_validator.py
+uv run nhs_number_validator.py
 ```
 
 ## Development & Linting
