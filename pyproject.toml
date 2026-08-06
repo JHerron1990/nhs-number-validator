@@ -1,11 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
 [project]
 name = "nhs-number-validator"
-version = "1.0.0"
-description = "A lightweight utility to validate NHS numbers using the Modulus 11 algorithm"
+version = "0.1.0"
+description = "A lightweight Rich CLI and library for validating NHS numbers using Modulus 11 checksums."
 readme = "README.md"
-requires-python = ">=3.8"
-dependencies = []
+requires-python = ">=3.11"
+dependencies = [
+    "rich>=13.7.0",
+]
+
+[project.scripts]
+nhs-validate = "nhs_number_validator.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nhs_number_validator"]
 
 [tool.ruff]
-target-version = "py38"
-select = ["E", "F", "B", "I"]
+line-length = 100
+target-version = "py311"
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.16.1",
+]
