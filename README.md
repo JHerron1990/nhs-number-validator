@@ -18,7 +18,7 @@ The NHS uses a specific checksum process to prevent data entry errors:
 4. Validates the result against the final (10th) digit. (If the calculated result is 10, the number is automatically deemed invalid).
 
 ## Project Structure
-```text
+```bash
 nhs-number-validator/
 ├── pyproject.toml
 ├── src/
@@ -42,7 +42,7 @@ nhs-number-validator/
 1. Clone this repository to your local machine:
 
 ```bash
-git clone [https://github.com/JHerron1990/nhs-number-validator.git](https://github.com/JHerron1990/nhs-number-validator.git)
+git clone https://github.com/JHerron1990/nhs-number-validator.git
 cd nhs-number-validator
 ```
 
@@ -58,7 +58,7 @@ uv sync
 Execute the registered script entry point using uv::
 
 ```bash
-uv run nhs-validate
+uv run nhs-number-validate
 ```
 
 ## Testing & Quality Assurance

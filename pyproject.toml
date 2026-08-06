@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-nhs-validate = "nhs_number_validator.cli:main"
+nhs-number-validate = "nhs_number_validator.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/nhs_number_validator"]
